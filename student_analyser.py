@@ -129,10 +129,3 @@ def grade_bands(students):
             bands["Fail"].append(item)
             
     return bands
-
-print(find_highest_students(students))
-print(find_lowest_students(students))
-print(calculate_average(students))
-print(count_domains(students))
-print(average_grade_by_domain(students))
-print(grade_bands(students))
